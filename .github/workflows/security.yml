@@ -1,0 +1,49 @@
+name: ShieldF:
+
+    runs-on: ubuntu-latest
+
+
+
+    steps:
+
+      - name: Checkout Code
+
+        uses: actions/checkout@v4
+
+
+
+      - name: Run Semgrep
+
+        uses: returntocorp/semgrep-action@v1
+
+
+
+  gitleaks:
+
+ubuntu-latest
+
+
+
+    steps:
+
+      - name: Checkout Code
+
+        uses: actions/checkout@v4
+
+
+
+    out Code
+
+        uses: actions/checkout@v4
+
+
+
+      - name: Run Trivy
+
+        uses: aquasecurity/trivy-action@master
+
+        with:
+
+          scan-type: fs
+
+          scan-ref: .
