@@ -1,0 +1,85 @@
+name: ShieldFlow DevSecOps Pipeline
+
+
+
+on:
+
+push:
+
+branches:
+
+- main
+
+
+
+jobs:
+
+semgrep-sast:
+
+name: Semgrep SAST Scan
+
+runs-on: ubuntu-latest
+
+
+
+```
+
+steps:
+
+  - name: Checkout Repository
+
+      uses: actions/  run: pip install semgrep
+
+
+
+        - name: Run Semgrep Scan
+
+            run: semgrep scan .
+
+            ```
+
+
+
+            gitleaks-secret-scan:
+
+            name: Gitleaks Secret Detectionntu-latest
+
+
+
+            ```
+
+            steps:
+
+              - name: Checkout Repository
+
+                  uses: actions/checkout@v3
+
+
+
+                    - name: Run Gitleaks
+
+                        uses: gitleaks/gitleaks-action@v2
+
+                        ```
+
+
+
+                        trivy-vulnerability-scan:
+
+                        name: Trivy Vulnerability Scan
+
+                        runs-on: ubuntu-latesteps:
+
+                          - name: Checkout Repository
+
+                              uses: actions/checkout@v3
+
+
+
+                                - name: Run Trivy Scan
+
+                                    uses:    scan-ref: .
+
+                                    ```
+
+                                    
